@@ -1,0 +1,70 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.btnnav{
+    border-radius: 10%;
+    margin-left: 10px;
+    height: 30px;
+    width:130px;
+    color: black;
+}
+
+.btnnav:hover{
+    background-color: black;
+    color: aliceblue;
+}
+
+.btnfooter{
+    margin-left: 10px;
+    height: 50px;
+    width: 150px;
+    background-color: rgb(255, 237, 158);
+    color: rgb(236, 107, 64);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    gap: 10px;
+}
+
+.btnfooter:hover{
+    background-color: cornsilk;
+    color: rgb(241, 227, 101);
+
+}
+
+a{
+    text-decoration: none;
+}
+
+.card{
+    border: 1px cornsilk;
+    color: rgb(0, 0, 0);
+    height: 100%;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+/* o @media serve para alterar as propriedades das tags com base no tamanho do dispositivo para
+garantir a reponsividadde do site, temos que verificar como fica a estilização em varios 
+tamanhos de telas diferentes, pode ser que no compuatador fique ok, porem quando acessado
+pelo celular o site quebre. Nese caso será necessario aplicar ajustes no tamanho de tela 
+com o @media()
+
+*Usamos o !important para força a estilização em uma tag, como a tag pode ter id e varias classes o htmls e css precisam saber qual estilo aplicar, 
+forçamos isso quando o !important no final do atributo.
+*/
+
+@media(max-width:750px){
+    button{
+        width: 50px!important;
+        height: 30px!important;
+    }
+
+}
